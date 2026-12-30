@@ -2,6 +2,8 @@
 
 [![Deploy to GitHub Pages](https://github.com/opensubsonic/opensubsonic.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/opensubsonic/opensubsonic.github.io/actions/workflows/pages.yml)
 
+**[Upstream references](UPSTREAM.md):** the issues and pull requests of this fork and their upstream counterparts.
+
 This is the source code for the OpenSubsonic documentation website. It is built with [Hugo](https://gohugo.io) and the [Docsy][] theme. 
 
 You can find detailed theme instructions in the [Docsy user guide][].
